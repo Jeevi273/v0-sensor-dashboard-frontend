@@ -1,14 +1,14 @@
 import React from "react"
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import type { Metadata } from "next"
+import { Geist } from "next/font/google"
 
-import './globals.css'
+import "./globals.css"
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const geist = Geist({ subsets: ["latin"], variable: "--font-sans" })
 
 export const metadata: Metadata = {
-  title: 'SensorScape - IoT Sensor Dashboard',
-  description: 'Monitor and manage your IoT sensors in real-time',
+  title: "SensorScape - IoT Sensor Dashboard",
+  description: "Monitor and manage your IoT sensors in real-time",
 }
 
 export default function RootLayout({
@@ -18,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} font-sans antialiased`}>{children}</body>
+      <body className={`${geist.variable} font-sans antialiased`}>{children}</body>
     </html>
   )
 }

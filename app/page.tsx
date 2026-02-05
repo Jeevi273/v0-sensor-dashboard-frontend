@@ -1,3 +1,5 @@
+"use client"
+
 import { DashboardLayout } from "@/components/dashboard/dashboard-layout"
 import { SensorCard } from "@/components/dashboard/sensor-card"
 import { CombinedSensorChart } from "@/components/dashboard/combined-sensor-chart"
