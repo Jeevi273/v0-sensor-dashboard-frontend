@@ -19,6 +19,7 @@ export function LocationPreview() {
             alt="Map showing sensor locations"
             fill
             className="object-cover"
+            priority
           />
         </div>
         <div className="mt-4 flex items-center justify-between">
